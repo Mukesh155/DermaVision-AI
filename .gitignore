@@ -1,22 +1,39 @@
 # Python
 __pycache__/
-*.pyc
-venv/
-.env
+*.py[cod]
+*.pyo
 
-# IDE
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Environment variables / secrets
+.env
+.env.*
+*.key
+secrets/
+
+# IDE / Editor
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# User-generated files
+# Runtime user uploads
 uploads/
 
-# Training outputs
+# Training logs / generated output
 training_logs/
 
-# Dataset
-dataset/
+# Jupyter
+.ipynb_checkpoints/
+
+# OS generated files
+.DS_Store
+Thumbs.db
 
 # Temporary files
 *.tmp
-*.log
+*.temp
