@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# User-generated files
+uploads/
+
+# Training outputs
+training_logs/
+
+# Dataset
+dataset/
+
+# Temporary files
+*.tmp
+*.log
